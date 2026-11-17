@@ -8,7 +8,7 @@ I run research and engineering projects with coordinated AI agents (Codex, Claud
 
 Joint work stays private until it is submitted. Public projects and research summaries are linked below, and I am happy to discuss my contributions and methods.
 
-**[akshatvalse.com](https://akshatvalse.com)** — every figure there is a live simulation rather than a recording, and each one is graded against a closed-form answer.
+**[akshatvalse.com](https://akshatvalse.com)** — a more polished way to understand my work, this github exists to provide the code used in my work while the site is the home for the in-depth explainations.
 
 ### Current work
 
